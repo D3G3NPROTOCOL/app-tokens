@@ -5972,14 +5972,6 @@
             "symbol": "VSD",
             "decimals": 18,
             "logoURI": "https://cdn.libertyswap.finance/app-tokens/token-logo/0xA54c05EBba92fa461003ABee4Cb3B2027E293AF6.png"
-        },
-        {
-            "chainId": 1,
-            "address": "0x7A58c0Be72BE218B41C608b7Fe7C5bB630736C71",
-            "name": "ConstitutionDAO",
-            "symbol": "PEOPLE",
-            "decimals": 18,
-            "logoURI": "https://cdn.libertyswap.finance/app-tokens/token-logo/0x7A58c0Be72BE218B41C608b7Fe7C5bB630736C71.png"
         }
     ],
     "logoURI": "https://cdn.libertyswap.finance/app-tokens/libertyx-icon.svg"
