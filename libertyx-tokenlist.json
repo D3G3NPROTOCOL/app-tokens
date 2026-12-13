@@ -5972,6 +5972,14 @@
             "symbol": "VSD",
             "decimals": 18,
             "logoURI": "https://cdn.libertyswap.finance/app-tokens/token-logo/0xA54c05EBba92fa461003ABee4Cb3B2027E293AF6.png"
+        },
+        {
+            "chainId": 369,
+            "address": "0x4570EC29744701Ec3D09Fd54Fa7538C7a27dF30C",
+            "name": "Liberty DEX",
+            "symbol": "DEX",
+            "decimals": 18,
+            "logoURI": "https://cdn.libertyswap.finance/launchpads/coins/0x4570ec29744701ec3d09fd54fa7538c7a27df30c.png"
         }
     ],
     "logoURI": "https://cdn.libertyswap.finance/app-tokens/libertyx-icon.svg"
